@@ -8,7 +8,7 @@ import numpy as np
 BALANCE      = 50_000
 MAX_DD       = 2_000
 EVAL_TARGET  = 3_000
-ACCOUNT_COST = 97
+ACCOUNT_COST = 125.6
 
 
 def calc_win_rate(rr: float, edge: float) -> float:

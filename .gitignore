@@ -1,2 +1,4 @@
-trade/
+.venv
 .idea
+.mff_rules.png
+__pycache__
